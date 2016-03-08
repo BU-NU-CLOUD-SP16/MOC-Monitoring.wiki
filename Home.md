@@ -9,3 +9,5 @@ Welcome to the MOC-Monitoring wiki!
 [How to Install Kafka MQ](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)
 
 [How to Install Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Persister)
+
+[How to Install InfluxDB](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)
