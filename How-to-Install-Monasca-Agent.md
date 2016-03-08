@@ -1,0 +1,1 @@
+Monasca Agent must installed on the monitored VM.
