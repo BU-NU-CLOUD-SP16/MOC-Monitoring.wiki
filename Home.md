@@ -7,3 +7,5 @@ Welcome to the MOC-Monitoring wiki!
 [How to Install Monasca API](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-API)
 
 [How to Install Kafka MQ](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)
+
+[How to Install Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Persister)
