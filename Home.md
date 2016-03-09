@@ -1,5 +1,9 @@
 Welcome to the MOC-Monitoring wiki!
 
+In order to install Monasca on MOC, first you must install all Monasca components.
+You must create a Monasca VM / physical node.
+
+
 [Monasca Infrastructure](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Monasca-Infrastructure)
 
 [How to Install Monasca Agent](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Agent)
