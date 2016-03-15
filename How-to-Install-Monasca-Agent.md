@@ -50,3 +50,9 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 	   monasca_statsd_port: 8125  
 
 `
+
+5. Now the Monasca agent is ready. You can start and stop agent as follows:
+
+   `sudo service monasca-agent start`
+
+   `sudo service monasca-agent stop`
