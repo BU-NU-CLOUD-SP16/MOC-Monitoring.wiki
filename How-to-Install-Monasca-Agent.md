@@ -38,7 +38,7 @@ sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --p
 	   url: http://192.168.0.10:8082/v2.0 #### This is the monitoring service url address, keystone authentication should be v2  
 	   user_domain_id: null  
 	   user_domain_name: null  
-	   username: #type username  
+	   username: #### Type username  
      Logging:  
 	   collector_log_file: /var/log/monasca/agent/collector.log #### Location of log files  
 	   forwarder_log_file: /var/log/monasca/agent/forwarder.log  
