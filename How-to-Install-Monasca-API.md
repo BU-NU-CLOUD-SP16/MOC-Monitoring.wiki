@@ -27,7 +27,26 @@ git clone git@github.com:openstack/monasca-api.git
 cd monasca-api
 sudo python setup.py install
 ```
+# NOTE
+* Make sure you install all the libraries in "requirements.txt". 
+* simport >=0.2.dev16 (simport should be 0.2.dev16 or bigger, otherwise api does not work properly.)
 
+# Configuration
+If it installs successfully, you will need to make changes to the following two files to reflect your system settings:
+
+* /home/ubuntu/monasca-api/etc/api-config.ini
+* /home/ubuntu/monasca-api/etc/api-config.conf
+
+After you change these configuration files you should either run `sudo python setup.py install` command again, or you have to create a symbolic link to /etc/monasca/api-config.ini and  /etc/monasca/api-config.conf.
+
+
+
+
+
+
+
+/etc/monasca/api-config.ini
+/etc/monasca/api-config.conf
 Config file in /usr/local/etc/monasca/api-config.conf
 
 ## The roles that are allowed full access to the API.
