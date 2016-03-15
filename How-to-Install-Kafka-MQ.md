@@ -8,7 +8,14 @@ mv kafka_2.9.2-0.8.1.1 kafka
 rm kafka_2.9.2-0.8.1.1.tgz
 sudo apt-get install -y zookeeper zookeeperd zookeeper-bin
 ```
-Then configure kafka: 
+# Configuration
+The configuration files are located in "/home/ubuntu/kafka/config". 
+
+* `server.properties` is for kafka
+* `zookeeper.properties` if for zookeeper
+
+We only edit the server.properties and set the 'host.name=0.0.0.0' when we test on MOC.
+
 ```
 sed -i.bak 's/#host.name=localhost/host.name=monasca/g' kafka/config/server.properties
 sed -i.bak 's/zookeeper.connect=localhost:2181/zookeeper.connect=monasca:2181/g' kafka/config/server.properties
