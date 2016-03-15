@@ -56,3 +56,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
    `sudo service monasca-agent start`
 
    `sudo service monasca-agent stop`
+
+
+6. Once you started agent, you should see running procesors for (supervisord,collector,forwarder,statd). 
+7. Also you confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
