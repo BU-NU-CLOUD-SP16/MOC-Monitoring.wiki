@@ -8,14 +8,13 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 
 # Set up
 1. Install pip and make sure it is the latest version.
-
-   `sudo apt-get install python-pip`
-
-   `sudo pip install --upgrade pip`
-
+```
+sudo apt-get install python-pip
+sudo pip install --upgrade pip
+```
 2. You must install the Monasca agent using pip as follows:
 
-  `  sudo pip install monasca-agent`
+  `sudo pip install monasca-agent`
 
 3. The Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
 
@@ -23,9 +22,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 
 4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. You must configure the line with "####".
 
-`
-
-
+```
      Api:  
 	   amplifier: 0  
 	   backlog_send_rate: 1000  
@@ -55,7 +52,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
      Statsd:  
 	   monasca_statsd_port: 8125  
 
-`
+```
 # Run Monasca Agent
 1. Now the Monasca agent is ready. You can start and stop agent as follows:
 
