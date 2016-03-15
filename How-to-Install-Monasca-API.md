@@ -5,7 +5,7 @@
 
 1. **Kafka** (The instructions for installing **Kafka** can be found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ).
 2. **InfluxDB** (The instructions for installing **InfluxDB** can be found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB). 
-3. Requires **monasca-common** from [https://github.com/openstack/monasca-common](https://github.com/openstack/monasca-common) First git clone this repository and do mvn install.
+3. Requires **monasca-common** from [https://github.com/openstack/monasca-common](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
 ```
 git clone git@github.com:openstack/monasca-common.git
 cd java
@@ -38,6 +38,9 @@ If it installs successfully, you will need to make changes to the following two 
 * /home/ubuntu/monasca-api/etc/api-config.conf
 
 After you change these configuration files you should either run `sudo python setup.py install` command again, or you have to create a symbolic link to /etc/monasca/api-config.ini and  /etc/monasca/api-config.conf.
+
+* We only edit "host=0.0.0.0" in api-config.ini. (This is probably not necessary)
+* You must configure the "/home/ubuntu/monasca-api/etc/api-config.conf" file. You must configure the line with "####".
 
 
 
