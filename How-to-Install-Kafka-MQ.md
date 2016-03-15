@@ -33,3 +33,8 @@ echo "Hello World" | ~/kafka/bin/kafka-console-producer.sh --broker-list localho
 ~/kafka/bin/kafka-console-consumer.sh --zookeeper localhost:2181 --topic MyTopic --from-beginning
 ```
 "Hello World" should return
+
+
+NOTE
+
+There is a dependency, kafka-python library, that need to be installed in a version less than 1.0. We installed version 0.9.5
