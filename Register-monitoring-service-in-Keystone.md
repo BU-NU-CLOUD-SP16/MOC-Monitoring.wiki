@@ -1,0 +1,1 @@
+Register monitoring service in Keystone
