@@ -59,7 +59,7 @@ sudo service monasca-agent start
 sudo service monasca-agent stop
 ```
 
-# Testing
+## Testing
 1. Once you started agent, you should see running processes for supervisord, collector, forwarder, and statd. 
 2. You can also confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
 
