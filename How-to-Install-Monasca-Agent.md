@@ -50,7 +50,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
      Main:  
 	   check_freq: 30  
 	   dimensions: {}  
-	   hostname: monasca_agent  
+	   hostname: monasca-agent  
 	   sub_collection_warn: 5  
      Statsd:  
 	   monasca_statsd_port: 8125  
