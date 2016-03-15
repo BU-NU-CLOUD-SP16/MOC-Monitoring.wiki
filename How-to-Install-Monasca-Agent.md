@@ -28,19 +28,19 @@ The agent configuration files are located in `/etc/monasca/agent`. You must conf
      Api:  
 	   amplifier: 0  
 	   backlog_send_rate: 1000  
-	   ca_file: /home/ubuntu/ca-cert.ctr #### *You have to define the ca_file (in production area we don't need it)*
+	   ca_file: /home/ubuntu/ca-cert.ctr #### You have to define the ca_file (in production area we don't need it)
 	   insecure: true  
-	   keystone_url: https://129.10.x.x:5000/v3 #### *Type keystone authentication url. Agent must use keystone authentication v3* 
+	   keystone_url: https://129.10.x.x:5000/v3 #### Type keystone authentication url. Agent must use keystone authentication v3 
 	   max_buffer_size: 1000  
-	   password:  #### *Type the password; Should be applied in monasca-setup* 
+	   password:  #### Type the password; Should be applied in monasca-setup 
 	   project_domain_id: null  
 	   project_domain_name: null  
 	   project_id: null  
-	   project_name: #### *Type the project name; Should be applied in monasca-setup* 
-	   url: http://192.168.0.10:8082/v2.0 #### *This is the monitoring service url address, keystone authentication should be v2*
+	   project_name: #### Type the project name; Should be applied in monasca-setup 
+	   url: http://192.168.0.10:8082/v2.0 #### This is the monitoring service url address, keystone authentication should be v2
 	   user_domain_id: null  
 	   user_domain_name: null  
-	   username: #### *Type username; Should be applied in monasca-setup*  
+	   username: #### Type username; Should be applied in monasca-setup  
      Logging:  
 	   collector_log_file: /var/log/monasca/agent/collector.log #### Location of log files  
 	   forwarder_log_file: /var/log/monasca/agent/forwarder.log  
@@ -49,7 +49,7 @@ The agent configuration files are located in `/etc/monasca/agent`. You must conf
      Main:  
 	   check_freq: 30  
 	   dimensions: {}  
-	   hostname: monasca-agent  
+	   hostname: monasca-agent ### Can keep as localhost, or change to appropriate host name
 	   sub_collection_warn: 5  
      Statsd:  
 	   monasca_statsd_port: 8125  
