@@ -1,5 +1,5 @@
-Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is only compatible with Ubuntu(March 2016). 
-[Here](https://github.com/openstack/monasca-agent) you can find the monasca agent repository.
+Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is only compatible with Ubuntu (March 2016). 
+* [Monasca agent repository](https://github.com/openstack/monasca-agent)
 
 # Requirements
 * If you are working on staging area then please make sure the monitored VM has a certification file of keystone. If you don't have it, then you have to copy cert file from controller machine.
