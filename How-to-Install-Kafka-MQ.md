@@ -12,7 +12,7 @@ sudo apt-get install -y zookeeper zookeeperd zookeeper-bin
 The configuration files are located in `/home/ubuntu/kafka/config`. 
 
 * `server.properties` is kafka config file
-* `zookeeper.properties` is zookeeper config gile
+* `zookeeper.properties` is zookeeper config file
 
 We only edit the server.properties and set the `host.name=0.0.0.0` when we test on MOC.
 
