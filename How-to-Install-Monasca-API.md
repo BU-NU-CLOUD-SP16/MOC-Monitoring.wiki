@@ -51,10 +51,10 @@ After you change these configuration files you should either run `sudo python se
 /etc/monasca/api-config.conf
 Config file in /usr/local/etc/monasca/api-config.conf
 
-## The roles that are allowed full access to the API.
+### The roles that are allowed full access to the API.
 default_authorized_roles = admin, user, domainuser, domainadmin, monasca-user
 
-## The roles that are allowed to only POST metrics to the API (used by the Monasca Agent).
+### The roles that are allowed to only POST metrics to the API (used by the Monasca Agent).
 agent_authorized_roles = admin, monasca-agent
 
 we added admin)
