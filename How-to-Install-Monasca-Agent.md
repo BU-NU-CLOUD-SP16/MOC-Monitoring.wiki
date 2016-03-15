@@ -22,7 +22,7 @@ Monasca agent has a script, called "monasca-setup", that should be used to autom
 ```
 sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:5000/v3
 ```
-The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. Configure the line with appended with "####".
+The agent configuration files are located in `/etc/monasca/agent`. You must configure the `agent.yaml` file. Configure the line with appended with "####".
 
 ```
      Api:  
@@ -63,11 +63,11 @@ sudo service monasca-agent stop
 
 ## Testing
 1. Once you started agent, you should see running processes for supervisord, collector, forwarder, and statd. 
-2. You can also confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
+2. You can also confirm agent is running properly by checking the log file of each processors which are located in `/var/log/monasca/agent/`
 
 
 # Metrics
-Metrics file are `.yaml` file and located in "/etc/monasca/agent/conf.d".
+Metrics file are `.yaml` file and located in `/etc/monasca/agent/conf.d`.
 The default metrics collected by Agents are 
 * cpu.yaml  
 * load.yaml
