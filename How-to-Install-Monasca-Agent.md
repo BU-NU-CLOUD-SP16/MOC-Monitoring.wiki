@@ -15,7 +15,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 
    `sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:35357/v3`
 
-4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. 
+4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. You must configure the line with "####".
 
 `
 
