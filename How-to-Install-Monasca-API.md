@@ -3,8 +3,9 @@
 1. Install prerequisites
 2. **Kafka** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)).
 3. **InfluxDB** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)).
-4. Install Java maven with command `sudo apt-get install maven`
-5. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
+4. Install Git with command `sudo apt-get install git`
+5. Install Java maven with command `sudo apt-get install maven`
+6. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
 ```
 git clone git@github.com:openstack/monasca-common.git
 cd java
