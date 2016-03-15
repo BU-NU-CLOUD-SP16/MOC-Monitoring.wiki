@@ -1,5 +1,21 @@
 #How to Install Monasca API
 
+
+#Requirements
+Requires monasca-common from [https://github.com/openstack/monasca-common](https://github.com/openstack/monasca-common) First clone this repository and do mvn install.
+```
+git clone git@github.com:openstack/monasca-common.git
+cd java
+mvn clean package
+```
+To install the python monasca-common modules, git clone the source and run the following command:
+```
+cd monasca-common
+sudo python setup.py install
+```
+
+
+
 Config file in /usr/local/etc/monasca/api-config.conf
 
 ## The roles that are allowed full access to the API.
