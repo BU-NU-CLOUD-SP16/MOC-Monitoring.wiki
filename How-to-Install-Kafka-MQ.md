@@ -21,6 +21,7 @@ sed -i.bak 's/#host.name=localhost/host.name=monasca/g' kafka/config/server.prop
 sed -i.bak 's/zookeeper.connect=localhost:2181/zookeeper.connect=monasca:2181/g' kafka/config/server.properties
 ```
 ## Running
+
 ```
 nohup bin/zookeeper-server-start.sh config/zookeeper.properties &
 nohup bin/kafka-server-start.sh config/server.properties &
