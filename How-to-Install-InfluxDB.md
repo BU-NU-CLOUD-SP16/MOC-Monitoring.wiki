@@ -1,6 +1,6 @@
 ## Installation
 
-We follow the instructions on this page: https://docs.influxdata.com/influxdb/v0.10/introduction/installation/
+We follow the instructions on this [page] https://docs.influxdata.com/influxdb/v0.10/introduction/installation/
 We are using version 0.10.1, which is the current stable version of influxDB.
 
 1. Download
