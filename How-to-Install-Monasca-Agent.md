@@ -7,20 +7,20 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 * Also make sure that there is a registered monitoring service in keystone. Please visit [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Register-monitoring-service-in-Keystone) for more information (which is going to be used as "monasca_url")
 
 # Set up
-1. Install pip and make sure it is the latest version.
+Install pip and make sure it is the latest version.
 ```
 sudo apt-get install python-pip
 sudo pip install --upgrade pip
 ```
-2. You must install the Monasca agent using pip as follows:
+Install the Monasca agent using pip as follows:
 ```
 sudo pip install monasca-agent
 ```
-3. The Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
+Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
 ```
 sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:5000/v3
 ```
-4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. You must configure the line with "####".
+The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. Configure the line with appended with "####".
 
 ```
      Api:  
@@ -28,7 +28,7 @@ sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --p
 	   backlog_send_rate: 1000  
 	   ca_file: /home/ubuntu/ca-cert.ctr #### You have to define the ca_file (in production area we don't need it)  
 	   insecure: true  
-	   keystone_url: https://129.10.x.x:5000/v3 #### Type keystone authentication url. Agent must use keystone authentication      v3  
+	   keystone_url: https://129.10.x.x:5000/v3 #### Type keystone authentication url. Agent must use keystone authentication v3  
 	   max_buffer_size: 1000  
 	   password:  #### Type the password  
 	   project_domain_id: null  
@@ -51,21 +51,20 @@ sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --p
 	   sub_collection_warn: 5  
      Statsd:  
 	   monasca_statsd_port: 8125  
-
 ```
 # Run Monasca Agent
-1. Now the Monasca agent is ready. You can start and stop agent as follows:
+Now the Monasca agent is ready. You can start and stop agent as follows:
+```
+sudo service monasca-agent start
+sudo service monasca-agent stop
+```
 
-   `sudo service monasca-agent start`
-
-   `sudo service monasca-agent stop`
-
-2. Once you started agent, you should see running procesors for (supervisord, collector, forwarder, statd). 
-3. Also you confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
+# Testing
+1. Once you started agent, you should see running processes for supervisord, collector, forwarder, and statd. 
+2. You can also confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
 
 
 # Metrics
-
 Metrics file are `.yaml` file and located in "/etc/monasca/agent/conf.d".
 The default metrics collected by Agents are 
 * cpu.yaml  
