@@ -13,13 +13,13 @@ sudo apt-get install python-pip
 sudo pip install --upgrade pip
 ```
 2. You must install the Monasca agent using pip as follows:
-
-  `sudo pip install monasca-agent`
-
+```
+sudo pip install monasca-agent
+```
 3. The Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
-
-   `sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:35357/v3`
-
+```
+sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:35357/v3`
+```
 4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. You must configure the line with "####".
 
 ```
