@@ -1,10 +1,11 @@
-Note that currently (March 2016), all monasca systems only work on Ubuntu machines. Before proceding git needs to be installed with the command:
+Note that currently (March 2016), all monasca systems only work on Ubuntu machines.
+Before proceeding, make sure apt-get is updated:
 ```
-sudo apt-get install -y git
+sudo apt-get update
 ```
-And setup the python environment and java environment with:
+Then install python-dev and pip:
 ```
 sudo apt-get install python-dev
-sudo pip install psutil
-sudo apt-get install -y python-pip default-jre default-jdk maven
+sudo apt-get install python-pip
+sudo pip install --upgrade pip
 ```
