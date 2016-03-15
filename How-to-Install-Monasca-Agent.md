@@ -1,10 +1,12 @@
 Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is only compatible with Ubuntu(March 2016). 
 [Here](https://github.com/openstack/monasca-agent/blob/master/docs/Agent.md) you can find the monasca agent repository.
 
+# Requirements
 * If you are working on staging area then please make sure the monitored VM has a certification file of keystone. If you don't have it, then you have to copy cert file from controller machine.
 
 * Also make sure that there is a registered monitoring service in keystone. Please visit [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Register-monitoring-service-in-Keystone) for more information (which is going to be used as "monasca_url")
 
+# Set up
 1. Install pip and make sure it is the latest version.
 
    `sudo apt-get install python-pip`
