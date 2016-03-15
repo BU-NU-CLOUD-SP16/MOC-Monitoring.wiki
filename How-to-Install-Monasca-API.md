@@ -5,7 +5,7 @@ Config file in /usr/local/etc/monasca/api-config.conf
 ## The roles that are allowed full access to the API.
 default_authorized_roles = admin, user, domainuser, domainadmin, monasca-user
 
-## The roles that are allowed to only POST metrics to the API. This role would be used by the Monasca Agent.
+## The roles that are allowed to only POST metrics to the API (used by the Monasca Agent).
 agent_authorized_roles = admin, monasca-agent
 
 we added admin)
