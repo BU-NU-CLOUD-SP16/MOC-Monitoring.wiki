@@ -33,11 +33,9 @@ Based on this [tutorial] (http://www.bogotobogo.com/Hadoop/BigData_hadoop_Zookee
 ```
  echo "Hello World" | ~/kafka/bin/kafka-console-producer.sh --broker-list localhost:9092 --topic MyTopic > /dev/null
 ~/kafka/bin/kafka-console-consumer.sh --zookeeper localhost:2181 --topic MyTopic --from-beginning
-"Hello World" should return
 ```
-
-
+"Hello World" should return
 
 ## NOTE
 
-There is a dependency, kafka-python library, that need to be installed in a version less than 1.0. We installed version 0.9.5
+There is a dependency, kafka-python library, that need to be installed in a version less than 1.0. We installed version 0.9.5. Follow this [tutorial](https://yaohuangportal.wordpress.com/2014/06/24/kafka-console-producer-sh-kafka_2-10-0-8-1-reported-slf4j-failed-to-load-class-org-slf4j-impl-staticloggerbinder/#comment-10).
