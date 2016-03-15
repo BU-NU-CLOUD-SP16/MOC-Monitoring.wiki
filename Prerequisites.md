@@ -3,8 +3,10 @@ Before proceeding with any monasca-related VM, make sure apt-get is updated:
 ```
 sudo apt-get update
 ```
-Then install pip:
+Then install pip and python-dev:
 ```
 sudo apt-get install python-pip
 sudo pip install --upgrade pip
+
+sudo apt-get install python-dev
 ```
