@@ -1,4 +1,4 @@
-* [Monasca API repository](https://github.com/openstack/monasca-api)
+* [Monasca API github repository](https://github.com/openstack/monasca-api)
 
 #Requirements
 
