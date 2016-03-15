@@ -1,11 +1,10 @@
-#How to Install Monasca API
-
-
 #Requirements
 
-1. **Kafka** (The instructions for installing **Kafka** can be found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ).
-2. **InfluxDB** (The instructions for installing **InfluxDB** can be found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB). 
-3. Requires **monasca-common** from [https://github.com/openstack/monasca-common](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
+1. Install prerequisites
+2. **Kafka** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)).
+3. **InfluxDB** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)).
+4. Install Java maven with command `sudo apt-get install maven`
+5. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
 ```
 git clone git@github.com:openstack/monasca-common.git
 cd java
@@ -16,7 +15,6 @@ To install the python monasca-common modules run the following command:
 cd monasca-common
 sudo python setup.py install
 ```
-
 
 # Installation
 monasca-api is a RESTful API server implemented in both Python and Java. Here we explain installation of python version.
