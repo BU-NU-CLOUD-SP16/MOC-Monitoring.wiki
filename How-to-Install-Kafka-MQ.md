@@ -9,7 +9,7 @@ rm kafka_2.9.2-0.8.1.1.tgz
 sudo apt-get install -y zookeeper zookeeperd zookeeper-bin
 ```
 # Configuration
-The configuration files are located in "/home/ubuntu/kafka/config". 
+The configuration files are located in `/home/ubuntu/kafka/config`. 
 
 * `server.properties` is for kafka
 * `zookeeper.properties` if for zookeeper
