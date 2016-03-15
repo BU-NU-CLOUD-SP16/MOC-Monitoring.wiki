@@ -49,6 +49,7 @@ After you change these configuration files you should either run `sudo python se
 
 /etc/monasca/api-config.ini
 /etc/monasca/api-config.conf
+
 Config file in /usr/local/etc/monasca/api-config.conf
 
 ### The roles that are allowed full access to the API.
