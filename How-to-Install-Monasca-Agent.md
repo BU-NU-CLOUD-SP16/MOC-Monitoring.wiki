@@ -62,3 +62,14 @@ sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --p
 
 2. Once you started agent, you should see running procesors for (supervisord, collector, forwarder, statd). 
 3. Also you confirm agent is running properly by checking the log file of each processors which are located in "/var/log/monasca/agent/"
+
+
+# Metrics
+
+Metrics file are `.yaml` file and located in "/etc/monasca/agent/conf.d".
+The default metrics collected by Agents are 
+* cpu.yaml  
+* load.yaml
+* memory.yaml
+* network.yaml 
+* vcenter.yaml
