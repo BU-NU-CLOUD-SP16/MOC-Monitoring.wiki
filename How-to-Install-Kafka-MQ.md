@@ -1,5 +1,3 @@
-How to Install Kafka MQ
-
 To Run:
 ```
 nohup bin/zookeeper-server-start.sh config/zookeeper.properties &
