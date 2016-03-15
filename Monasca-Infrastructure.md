@@ -1,1 +1,1 @@
-Monasca Infrastructure
+![alt text](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/blob/master/VM%20architecture.png)
