@@ -4,5 +4,6 @@ sudo apt-get install -y git
 ```
 And setup the python environment and java environment with:
 ```
+sudo apt-get install python-dev
 sudo apt-get install -y python-pip default-jre default-jdk maven
 ```
