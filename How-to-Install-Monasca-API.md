@@ -28,8 +28,8 @@ cd monasca-api
 sudo python setup.py install
 ```
 # NOTE
-* Make sure you install all the libraries in "requirements.txt". 
-* simport >=0.2.dev16 (simport should be 0.2.dev16 or bigger, otherwise api does not work properly.)
+* Make sure you install all the libraries in "**requirements.txt**". 
+* **simport >=0.2.dev16** (simport should be 0.2.dev16 or bigger, otherwise api does not work properly.)
 
 # Configuration
 If it installs successfully, you will need to make changes to the following two files to reflect your system settings:
