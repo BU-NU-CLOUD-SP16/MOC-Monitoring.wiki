@@ -73,3 +73,6 @@ The default metrics collected by Agents are
 * memory.yaml
 * network.yaml 
 * vcenter.yaml
+
+
+For learn more about how to add more metrics please visit [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Metrics-Configuration)
