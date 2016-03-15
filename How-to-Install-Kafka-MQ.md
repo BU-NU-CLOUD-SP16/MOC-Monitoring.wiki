@@ -14,7 +14,7 @@ The configuration files are located in "/home/ubuntu/kafka/config".
 * `server.properties` is for kafka
 * `zookeeper.properties` if for zookeeper
 
-We only edit the server.properties and set the 'host.name=0.0.0.0' when we test on MOC.
+We only edit the server.properties and set the `host.name=0.0.0.0` when we test on MOC.
 
 ```
 sed -i.bak 's/#host.name=localhost/host.name=monasca/g' kafka/config/server.properties
