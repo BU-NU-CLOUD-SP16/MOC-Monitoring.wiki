@@ -6,6 +6,7 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 * Also make sure you have a registered monitoring service in keystone. 
 
 1. Install pip and make sure it is the latest version.
+
    `sudo apt-get install python-pip`
 
    `sudo pip install --upgrade pip`
