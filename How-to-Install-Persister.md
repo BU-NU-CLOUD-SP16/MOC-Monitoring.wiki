@@ -33,3 +33,8 @@ If you would like to run it in background, do:
 ```
 sudo nohup python persister.py --config-file persister.conf &
 ```
+
+###NOTE
+
+There is a dependency, kafka-python library, that need to be installed in a version less than 1.0. 
+We installed version 0.9.5
