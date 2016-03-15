@@ -6,7 +6,7 @@ Here we describe, how you can install Monasca Monitoring Infrastructure.
 
 # Installations
 
-Please install components in the following order. The first 4 components which are influxdb, kafka MQ, Persister and Monasca API can be installed on a single node. Monasca Agents must installed on the monitored node.
+In order to complete the installation, please install the following components. First 4 components which are influxdb, kafka MQ, Persister and Monasca API can be installed on a single node. Monasca Agents must installed on the monitored node.
 
 1. [How to Install InfluxDB](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)
 
