@@ -1,17 +1,20 @@
 Welcome to the MOC-Monitoring wiki!
 
-In order to install Monasca on MOC, first you must install all Monasca components.
-You must create a Monasca VM / physical node.
-
+Here we describe, how you can install Monasca Monitoring Infrastructure.
 
 [Monasca Infrastructure](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Monasca-Infrastructure)
 
-[How to Install Monasca Agent](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Agent)
+# Installations
 
-[How to Install Monasca API](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-API)
+Please install components in the following order. The first 4 components which are influxdb, kafka MQ, Persister and Monasca API can be installed on a single node. Monasca Agents must installed on the monitored node.
 
-[How to Install Kafka MQ](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)
+1. [How to Install InfluxDB](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)
 
-[How to Install Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Persister)
+2. [How to Install Kafka MQ](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)
 
-[How to Install InfluxDB](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)
+3. [How to Install Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Persister)
+
+4. [How to Install Monasca API](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-API)
+
+5. [How to Install Monasca Agent](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Agent)
+
