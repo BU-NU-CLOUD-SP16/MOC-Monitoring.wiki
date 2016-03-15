@@ -1,4 +1,18 @@
 ## Installation
+First install kafka and its dependence scala and zookeeper
+```
+sudo apt-get install -y scala
+wget http://mirror.switch.ch/mirror/apache/dist/kafka/0.8.1.1/kafka_2.9.2-0.8.1.1.tgz
+tar xvf kafka_2.9.2-0.8.1.1.tgz
+mv kafka_2.9.2-0.8.1.1 kafka
+rm kafka_2.9.2-0.8.1.1.tgz
+sudo apt-get install -y zookeeper zookeeperd zookeeper-bin
+```
+Then configure kafka: 
+```
+sed -i.bak 's/#host.name=localhost/host.name=monasca/g' kafka/config/server.properties
+sed -i.bak 's/zookeeper.connect=localhost:2181/zookeeper.connect=monasca:2181/g' kafka/config/server.properties
+```
 ## Running
 ```
 nohup bin/zookeeper-server-start.sh config/zookeeper.properties &
