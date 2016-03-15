@@ -27,5 +27,9 @@ python setup.py install
 In the monasca-persister/monasca-persister directory, run the following command:
 
 ```
-python persister.py --config-file persister.conf
+sudo python persister.py --config-file persister.conf
+```
+If you would like to run it in background, do:
+```
+sudo nohup python persister.py --config-file persister.conf &
 ```
