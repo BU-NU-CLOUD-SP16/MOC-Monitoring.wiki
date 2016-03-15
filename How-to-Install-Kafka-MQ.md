@@ -36,6 +36,7 @@ Based on this [tutorial] (http://www.bogotobogo.com/Hadoop/BigData_hadoop_Zookee
 ````
 
 `"Hello World" should return`
-NOTE
+
+## NOTE
 
 There is a dependency, kafka-python library, that need to be installed in a version less than 1.0. We installed version 0.9.5
