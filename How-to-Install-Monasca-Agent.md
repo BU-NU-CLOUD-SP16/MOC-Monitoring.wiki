@@ -17,12 +17,14 @@ Monasca Agent must installed on the monitored VM.
 4. The agent configuration files are located in /etc/monasca/agent. You must configure the "agent.yaml" file. 
 
 `
+
+
     Api:  
 	amplifier: 0  
 	backlog_send_rate: 1000  
 	ca_file: /home/ubuntu/ca-cert.ctr   #You have to define the ca_file (in production area we don't need it)  
 	insecure: true  
-	keystone_url: https://129.10.x.x:5000/v3 #Type keystone authentication url. Agent must use keystone authentication  v3  
+	keystone_url: https://129.10.x.x:5000/v3 #Type keystone authentication url. Agent must use keystone authentication      v3  
 	max_buffer_size: 1000  
 	password: xxxxx #Type the password  
 	project_domain_id: null  
@@ -33,6 +35,7 @@ Monasca Agent must installed on the monitored VM.
 	user_domain_id: null  
 	user_domain_name: null  
 	username: #type username  
+
    Logging:  
 	collector_log_file: /var/log/monasca/agent/collector.log #Define location of log files  
 	forwarder_log_file: /var/log/monasca/agent/forwarder.log  
