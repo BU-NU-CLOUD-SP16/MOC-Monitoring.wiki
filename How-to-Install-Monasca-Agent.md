@@ -49,6 +49,7 @@ The agent configuration files are located in `/etc/monasca/agent`. You must conf
      Statsd:  
 	   monasca_statsd_port: 8125  
 ```
+A full explanation of the `agent.yaml` is avaible in the agent at `usr/local/share/monasca/agent/agent.yaml.template`
 # Run Monasca Agent
 Now the Monasca agent is ready. You can start and stop agent as follows:
 ```
