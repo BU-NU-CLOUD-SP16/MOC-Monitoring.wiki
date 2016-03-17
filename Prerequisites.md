@@ -10,3 +10,8 @@ sudo pip install --upgrade pip
 
 sudo apt-get install python-dev
 ```
+And install Java environment:
+```
+sudo apt-get install default-jre
+sudo apt-get install default-jdk
+```
