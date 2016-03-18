@@ -2,7 +2,7 @@ Welcome to the MOC-Monitoring wiki!
 
 Here we describe, how you can install Monasca Monitoring Infrastructure.
 
-[Monasca Infrastructure](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Monasca-Infrastructure)
+![alt text](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/blob/master/VM%20architecture.png)
 
 # Installations
 
