@@ -51,6 +51,7 @@ The agent configuration files are located in `/etc/monasca/agent`. You must conf
 ```
 A full explanation of the `agent.yaml` is avaible in the agent at `usr/local/share/monasca/agent/agent.yaml.template`
 # Run Monasca Agent
+*Note:* Before running, make sure `/var/run/` has permission to write so supervisor can create its necessary `.pid` files. Use the command `sudo chmod 777 /var/run`.
 Now the Monasca agent is ready. You can start and stop agent as follows:
 ```
 sudo service monasca-agent start
