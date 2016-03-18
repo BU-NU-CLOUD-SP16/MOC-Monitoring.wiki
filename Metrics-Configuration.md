@@ -11,7 +11,7 @@
 `etc/monasca/agent/conf.d`
 
 **Example configuration .yaml**:
-`/usr/local/share/monasca/agent/conf.d$`
+`/usr/local/share/monasca/agent/conf.d`
 
 **Python files**:
 `/usr/local/lib/python2.7/dist-packages/monasca_agent/collector/checks_d`
