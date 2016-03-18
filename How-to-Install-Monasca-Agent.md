@@ -72,6 +72,6 @@ The default metrics collected by Agents are
 * memory.yaml
 * network.yaml 
 * vcenter.yaml
-* disk.yaml
+* disk.yaml *Note*: you might notice that the collector returns an error for disk about permissions to `/sys/kernel/debug/tracing`. Don't worry, as that does not affect operation.
 
 For learn more about how to add more metrics please visit [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Metrics-Configuration)
