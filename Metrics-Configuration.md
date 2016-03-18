@@ -3,6 +3,8 @@
 
 # Creating plugins
 ## Using default supplied plugins
+Either using the format provided by the official documentation, or the example yamls, create a yaml file with the exact name in `etc/monasca/agent/conf.d`. Restarting the agent should get the plugin to be automatically recognized.
+
 ##  Placing custom plugins
 
 
