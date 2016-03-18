@@ -15,7 +15,7 @@ Please  **follow this installation order**;
 
 3. [How to Install Kafka MQ](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)
 
-4. [How to Install Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Persister)
+4. [How to Install Monasca Persister](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Persister)
 
 5. [How to Install Monasca API](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-API)
 
