@@ -2,7 +2,7 @@
 
 #Requirements
 
-1. Install prerequisites
+1. Install [prerequisites] (https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Prerequisites)
 2. **Kafka** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Kafka-MQ)).
 3. **InfluxDB** (The instructions for installing found [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-InfluxDB)).
 4. Install Git with command `sudo apt-get install git`
