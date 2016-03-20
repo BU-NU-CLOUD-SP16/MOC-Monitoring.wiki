@@ -27,12 +27,16 @@ By default Grafana will log to /var/log/grafana
 
 ### View the Dashboard
 visit: http://hostIP:3000/
+
 Default Username: admin
+
 Default Password: admin
 
 ### Bind Data Source to InfluxDB
 Data Sources -> Add new
+
 InfluxDB version is 0.9
+
 Default InfluxDB port is 8086
 
 ### View the Data from InfluxDB
