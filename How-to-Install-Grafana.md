@@ -41,8 +41,12 @@ Default InfluxDB port is 8086
 
 ### View the Data from InfluxDB
 1) Create new Dashboard.
+
 2) Create new Panel.
+
 3) Select proper data source and table for the panel.
+
 4) Customize the format of panel as you like.
+
 For more customization and query operations, visit [official user guide](http://docs.grafana.org/guides/basic_concepts/).
 
