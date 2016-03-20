@@ -4,13 +4,13 @@ Grafana is a leading open source application for visualizing large-scale measure
 It provides a powerful and elegant way to create, share, and explore data and dashboards from your disparate metric databases, either with your team or the world.
 
 ### Install Grafana on Ubuntu
-`$ wget https://grafanarel.s3.amazonaws.com/builds/grafana_2.6.0_amd64.deb
-$ sudo apt-get install -y adduser libfontconfig
-$ sudo dpkg -i grafana_2.6.0_amd64.deb`
+`$ wget https://grafanarel.s3.amazonaws.com/builds/grafana_2.6.0_amd64.deb`
+`$ sudo apt-get install -y adduser libfontconfig`
+`$ sudo dpkg -i grafana_2.6.0_amd64.deb`
 
 For other ways to install Grafana, visit [here](http://docs.grafana.org/installation/).
 
-# Start Grafana Service
+### Start Grafana Service
 `$ sudo service grafana-server start`
 This will start the grafana-server process as the grafana user, which was created during the package installation. The default HTTP port is 3000 and default user and group is admin.
 For other ways to start Grafana service, visit [here](http://docs.grafana.org/installation/debian/)
