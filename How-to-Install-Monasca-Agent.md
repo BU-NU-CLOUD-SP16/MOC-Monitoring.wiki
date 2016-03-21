@@ -9,6 +9,10 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 * Also make sure that there is a registered monitoring service in keystone. Please visit [here](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/Register-monitoring-service-in-Keystone) for more information (which is going to be used as "monasca_url")
 
 # Set up
+Install the dependance sysstat,a linux collection of basic system monitoring tools that monasca-agent will use
+```
+sudo apt-get install sysstat
+```
 Install the Monasca agent using pip as follows:
 ```
 sudo pip install monasca-agent
