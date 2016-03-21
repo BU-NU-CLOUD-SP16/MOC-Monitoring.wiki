@@ -22,7 +22,7 @@ ln -s ../monasca-ui/monitoring monitoring
 # Set up Grafana
 ```
 cd ..
-ln -r -s grafana/src <apache_document_root>/grafana
+ln -r -s grafana/src horizon/monitoring/static/grafana
 cd grafana
 cp config.monasca.js config.js
 ```
