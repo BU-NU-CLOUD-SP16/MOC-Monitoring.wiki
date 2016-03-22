@@ -9,8 +9,8 @@
 5. Install Java maven with command `sudo apt-get install maven`
 6. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
 ```
-git clone git@github.com:openstack/monasca-common.git
-cd java
+git clone https://github.com/stackforge/monasca-common.git
+cd monasca-common
 mvn clean package
 ```
 To install the python monasca-common modules run the following command:
