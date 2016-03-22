@@ -15,7 +15,7 @@ sudo apt-get install sysstat
 ```
 Install the Monasca agent using pip as follows:
 ```
-sudo pip install monasca-agent
+sudo pip install --upgrade monasca-agent
 ```
 Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
 ```
