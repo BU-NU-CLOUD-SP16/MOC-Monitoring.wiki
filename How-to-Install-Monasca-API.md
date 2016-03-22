@@ -11,7 +11,7 @@
 ```
 git clone https://github.com/stackforge/monasca-common.git
 cd monasca-common
-mvn clean package
+mvn clean install
 ```
 To install the python monasca-common modules run the following command:
 ```
