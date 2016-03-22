@@ -7,9 +7,8 @@ Then install pip and python-dev:
 ```
 sudo apt-get install python-pip
 sudo pip install --upgrade pip
-sudo pip install psutil
-
 sudo apt-get install python-dev
+sudo pip install psutil
 ```
 And install Java environment:
 ```
