@@ -10,6 +10,8 @@ Monasca Agent must installed on the monitored VM. Currently, Monasca Agent is on
 
 # Set up
 Install the dependance sysstat,a linux collection of basic system monitoring tools that monasca-agent will use
+
+For Ubuntu:
 ```
 sudo apt-get install sysstat
 ```
@@ -18,7 +20,7 @@ Install the Monasca agent using pip as follows:
 sudo pip install --upgrade monasca-agent
 ```
 
-If you are using Centos7:
+For Centos7:
 ```
 sudo yum install sysstat
 sudo pip install --upgrade monasca-agent
