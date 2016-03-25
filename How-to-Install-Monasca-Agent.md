@@ -17,6 +17,12 @@ Install the Monasca agent using pip as follows:
 ```
 sudo pip install --upgrade monasca-agent
 ```
+
+If you are using Centos7:
+```
+sudo yum install sysstat
+sudo pip install --upgrade monasca-agent
+```
 Monasca agent has a script, called "monasca-setup", that should be used to automatically configure the Agent to send metrics to a Monasca API. 
 ```
 sudo monasca-setup --username KEYSTONE_USERNAME --password KEYSTONE_PASSWORD --project_name KEYSTONE_PROJECT_NAME --keystone_url http://URL_OF_KEYSTONE_API:5000/v3
