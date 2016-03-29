@@ -8,7 +8,8 @@
 4. Install Git with command `sudo apt-get install git`
 5. Install Java environment with command `sudo apt-get install default-jre` & `sudo apt-get install default-jdk`
 5. Install Java maven with command `sudo apt-get install maven`
-6. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
+6. Install Gunicorn (to be able to run monasca-api) with command `sudo apt-get install gunicorn`
+7. Requires **monasca-common** from [here](https://github.com/openstack/monasca-common). First git clone this repository and do mvn install.
 ```
 git clone https://github.com/stackforge/monasca-common.git
 cd monasca-common
