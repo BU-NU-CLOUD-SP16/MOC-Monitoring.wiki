@@ -196,4 +196,4 @@ gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste ~/monasca-
 ```
 
 ##Note
-Make sure paste.deploy is installed to have gunicorn to run. Use the command `sudo pip install PasteDeploy`
+Make sure paste.deploy is installed to have gunicorn to run. Use the command `sudo pip install PasteDeploy`, and eventlet with `sudo pip install eventlet`
