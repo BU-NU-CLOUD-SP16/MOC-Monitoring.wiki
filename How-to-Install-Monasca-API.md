@@ -188,9 +188,12 @@ agent_authorized_roles = admin, monasca-agent (we added admin)
 #Running
 To run the server in foreground mode, use:
 ```
-gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste /etc/monasca/api-config.ini
+gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste ~/monasca-api/etc/api-config.ini
 ```
 To run the server in the background using daemons, use:
 ```
-gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste /etc/monasca/api-config.ini -D
+gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste ~/monasca-api/etc/api-config.ini -D
 ```
+
+##Note
+Make sure paste.deploy is installed to have gunicorn to run. Use the command `sudo pip install PasteDeploy`
