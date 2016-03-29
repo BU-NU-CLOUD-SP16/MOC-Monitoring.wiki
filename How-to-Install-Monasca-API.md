@@ -25,7 +25,7 @@ monasca-api is a RESTful API server implemented in both Python and Java. Here we
 To install the python api implementation, git clone the source and run the following command:
 
 ```
-git clone git@github.com:openstack/monasca-api.git
+git clone https://github.com/openstack/monasca-api
 cd monasca-api
 sudo python setup.py install
 ```
