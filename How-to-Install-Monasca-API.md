@@ -43,8 +43,8 @@ If it installs successfully, you will need to make changes to the following two 
 After you change these configuration files you should either run `sudo python setup.py install` command again, or you have to create a symbolic links to these config files;
 
 ``` 
-sudo ln -s monasca-api/etc/api-config.ini /etc/monasca  /etc/monasca/api-config.ini
-sudo ln -s monasca-api/etc/api-config.conf /etc/monasca/pi-config.conf
+sudo ln -s /home/ubuntu/monasca-api/etc/api-config.ini /etc/monasca/api-config.ini
+sudo ln -s /home/ubuntu/monasca-api/etc/api-config.conf /etc/monasca/pi-config.conf
 
 ```
 * We only edit "host=0.0.0.0" in api-config.ini. (This is probably not necessary)
