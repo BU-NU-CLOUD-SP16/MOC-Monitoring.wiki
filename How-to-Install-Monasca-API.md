@@ -200,13 +200,16 @@ To run the server in the background using daemons, use:
 gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste ~/monasca-api/etc/api-config.ini -D
 ```
 
-#Fixing the errors:
-```gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>```
+#Errors:
+We faced with following errors during installation:
+
+* ```gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>```
+
 Then you have to run the server with config parameters
 
 ``` gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste /etc/monasca/api-config.ini --log-file=- ```
 
-So fixed the errors by installing following libraries;
+We fixed the errors by installing following libraries;
 
 ```
 sudo pip install falcon
