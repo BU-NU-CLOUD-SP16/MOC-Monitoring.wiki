@@ -40,8 +40,13 @@ If it installs successfully, you will need to make changes to the following two 
 * /home/ubuntu/monasca-api/etc/api-config.ini
 * /home/ubuntu/monasca-api/etc/api-config.conf
 
-After you change these configuration files you should either run `sudo python setup.py install` command again, or you have to create a symbolic link to /etc/monasca/api-config.ini  with `sudo ln -s monasca-api/etc/api-config.ini /etc/monasca` and  /etc/monasca/api-config.conf with `sudo ln -s monasca-api/etc/api-config.conf /etc/monasca`.
+After you change these configuration files you should either run `sudo python setup.py install` command again, or you have to create a symbolic links to these config files;
 
+``` 
+sudo ln -s monasca-api/etc/api-config.ini /etc/monasca  /etc/monasca/api-config.ini
+sudo ln -s monasca-api/etc/api-config.conf /etc/monasca/pi-config.conf
+
+```
 * We only edit "host=0.0.0.0" in api-config.ini. (This is probably not necessary)
 * You must configure the "/home/ubuntu/monasca-api/etc/api-config.conf" file. You must configure the line with "####".
 ```
@@ -195,5 +200,29 @@ To run the server in the background using daemons, use:
 gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste ~/monasca-api/etc/api-config.ini -D
 ```
 
+#Fixing the errors:
+```gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>```
+Then you have to run the server with config parameters
+
+``` gunicorn -k eventlet --worker-connections=2000 --backlog=1000 --paste /etc/monasca/api-config.ini --log-file=- ```
+
+So fixed the errors by installing following libraries;
+
+```
+sudo pip install falcon
+sudo apt-get install python-oslo-log
+sudo apt-get install python-keystonemiddleware
+sudo apt-get install python-oslo-middleware
+sudo pip install simplejson
+sudo pip install voluptuous
+sudo pip install kafka
+sudo pip install influxdb
+sudo pip install pyparsing
+sudo pip install pymysql
+sudo pip install validate_email
+
+```
+
+Log file for monasca is located in:  ```/tmp/monasca-api.log```
 ##Note
 Make sure paste.deploy is installed to have gunicorn to run. Use the command `sudo pip install PasteDeploy`, and eventlet with `sudo pip install eventlet`
