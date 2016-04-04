@@ -11,6 +11,22 @@ cd horizon
 ./run_tests.sh
 cp openstack_dashboard/local/local_settings.py.example openstack_dashboard/local/local_settings.py
 ```
+Go to openstack_dashboard/local/local_setting.py
+Comment out the two lines
+```
+OPENSTACK_HOST = "127.0.0.1"
+OPENSTACK_KEYSTONE_URL = "http://%s:5000/v2.0" % OPENSTACK_HOST
+```
+Add a line
+```
+OPENSTACK_KEYSTONE_URL = "#your keystone ip address"
+```
+Change the OPENSTACK_KEYSTONE_DEFAULT_ROLE from _member_ to admin.
+Uncommet the line
+```
+OPENSTACK_SSL_CACERT = '/path/to/cacert.pem'
+```
+Change the value of OPENSTACK_SSL_CACERT to '/etc/ssl/certs/ca-certificates.crt'
 
 # Set up Monasca-UI
 ```
