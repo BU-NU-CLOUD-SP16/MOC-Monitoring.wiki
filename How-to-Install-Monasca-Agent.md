@@ -23,6 +23,7 @@ sudo pip install --upgrade monasca-agent
 For Centos7:
 ```
 sudo yum install sysstat
+sudo easy_install -U setuptools (Just do it for RHEL)
 sudo pip install --upgrade monasca-agent
 ```
 
