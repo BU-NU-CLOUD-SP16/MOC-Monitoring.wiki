@@ -1,7 +1,7 @@
 ## Installation
 First install kafka and its dependence scala and zookeeper
 ```
-install slf4j-simple-1.6.2.jar file (download in ~/kafka/lib)
+install slf4j-simple-1.6.2.jar file (download in ~/kafka/lib, then copy the slf4j-nop-1.7.21.jar in ~/kafka/lib)
 sudo apt-get install -y scala
 wget http://mirror.switch.ch/mirror/apache/dist/kafka/0.8.1.1/kafka_2.9.2-0.8.1.1.tgz
 tar xvf kafka_2.9.2-0.8.1.1.tgz
