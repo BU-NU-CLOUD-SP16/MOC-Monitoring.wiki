@@ -16,7 +16,7 @@ cp openstack_dashboard/local/local_settings.py.example openstack_dashboard/local
 ```
 cp ../monasca-ui/monitoring/enabled/_50_admin_add_monitoring_panel.py openstack_dashboard/enabled/.
 ln -s ../monasca-ui/monitoring monitoring
-./run_tests #load monasca-client into virtualenv
+./run_tests.sh #load monasca-client into virtualenv
 ```
 
 # Set up Grafana
