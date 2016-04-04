@@ -21,7 +21,6 @@ Add a line
 ```
 OPENSTACK_KEYSTONE_URL = "#your keystone ip address"
 ```
-Change the OPENSTACK_KEYSTONE_DEFAULT_ROLE from "_member_" to "admin".
 Uncommet the line
 ```
 OPENSTACK_SSL_CACERT = '/path/to/cacert.pem'
