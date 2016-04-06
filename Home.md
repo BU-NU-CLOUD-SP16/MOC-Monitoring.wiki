@@ -25,4 +25,4 @@ Please  **follow this installation order**;
 
 8. [How to Install Monasca UI](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-install-Monasca-UI)
 
-9.[How to Monitor Openstack VMs](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Monitor-Openstack-VMs)
+9. [How to Monitor Openstack VMs](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Monitor-Openstack-VMs)
