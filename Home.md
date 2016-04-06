@@ -21,6 +21,8 @@ Please  **follow this installation order**;
 
 6. [How to Install Monasca Agent](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Monasca-Agent)
 
-6. [How to Install Grafana](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Grafana)
+7. [How to Install Grafana](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Install-Grafana)
 
-6. [How to Install Monasca UI](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-install-Monasca-UI)
+8. [How to Install Monasca UI](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-install-Monasca-UI)
+
+9.[How to Monitor Openstack VMs](https://github.com/BU-NU-CLOUD-SP16/MOC-Monitoring/wiki/How-to-Monitor-Openstack-VMs)
