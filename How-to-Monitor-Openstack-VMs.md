@@ -33,3 +33,6 @@ instances:
 - {}
 ```
 
+# RUN
+
+```sudo service monasca-agent start```
