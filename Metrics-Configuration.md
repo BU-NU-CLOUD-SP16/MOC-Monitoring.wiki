@@ -13,7 +13,8 @@ Either using the format provided by the official documentation, or the example y
 `etc/monasca/agent/conf.d`
 
 **Example configuration .yaml**:
-`/usr/local/share/monasca/agent/conf.d`
+* In Ubuntu: `/usr/local/share/monasca/agent/conf.d`
+* In Centos: `/usr/share/monasca/agent/conf.d/`
 
 **Python files**:
 * In Ubuntu:`/usr/local/lib/python2.7/dist-packages/monasca_agent/collector/checks_d`
