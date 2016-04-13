@@ -17,4 +17,4 @@ Either using the format provided by the official documentation, or the example y
 
 **Python files**:
 * In Ubuntu:`/usr/local/lib/python2.7/dist-packages/monasca_agent/collector/checks_d`
-* In Centos/REFL:`/usr/lib/python2.7/site-packages/monasca_agent/collector/checks_d/`
+* In Centos:`/usr/lib/python2.7/site-packages/monasca_agent/collector/checks_d/`
