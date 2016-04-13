@@ -16,4 +16,5 @@ Either using the format provided by the official documentation, or the example y
 `/usr/local/share/monasca/agent/conf.d`
 
 **Python files**:
-`/usr/local/lib/python2.7/dist-packages/monasca_agent/collector/checks_d`
+In Ubuntu:`/usr/local/lib/python2.7/dist-packages/monasca_agent/collector/checks_d`
+In Centos/REFL:`/usr/lib/python2.7/site-packages/monasca_agent/collector/checks_d/`
