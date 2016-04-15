@@ -10,7 +10,7 @@ Either using the format provided by the official documentation, or the example y
 
 # Plugin file Locations
 **Configuration .yaml**:
-`etc/monasca/agent/conf.d`
+`/etc/monasca/agent/conf.d`
 
 **Example configuration .yaml**:
 * In Ubuntu: `/usr/local/share/monasca/agent/conf.d`
